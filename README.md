@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi everyone, I'm AzureBeagle31 🧠
 
-<!--
-**AzureBeagle31/AzureBeagle31** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Programmer. Probably reading docs.
 
-Here are some ideas to get you started:
+I'm a programmer. First, solve the problem. Then write the code. Writing from Rosario Argentina.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Who am I
+
+- 🎯 Interested in automation and side projects
+- 🌱 Learning Romanian and Turkish
+- 🔭 Currently building a self-hosted dashboard
+
+## Currently
+
+- 📚 Learning Scala and OCaml
+- 🧪 Exploring web performance
+- 🔨 Building a weekend experiment
+
+## Spoken languages
+
+- Hindi & Dutch speaker
+
+## Off-screen
+
+- Into self-hosting and climbing
+- Usually outside when the weather cooperates
+
+_Happy coding!_
